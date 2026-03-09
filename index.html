@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>产品经理作品集</title>
+<style>
+:root{
+--bg:#f5f7fb;
+--card:#ffffff;
+--text:#0f172a;
+--muted:#64748b;
+--line:rgba(15,23,42,.08);
+--shadow:0 20px 50px rgba(15,23,42,.08);
+}
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","PingFang SC",sans-serif;
+color:var(--text);
+background:
+radial-gradient(circle at top left,rgba(147,197,253,.35),transparent 25%),
+linear-gradient(180deg,#fbfcff 0%,var(--bg) 100%);
+}
+
+.wrap{
+width:min(1240px,calc(100% - 32px));
+margin:0 auto;
+}
+
+header{
+padding:56px 0 30px;
+}
+
+header h1{
+margin:0;
+font-size:clamp(30px,6vw,56px);
+letter-spacing:-.04em;
+}
+
+header p{
+margin-top:10px;
+color:var(--muted);
+font-size:15px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:24px;
+padding-bottom:50px;
+}
+
+.project{
+background:var(--card);
+border:1px solid var(--line);
+border-radius:28px;
+padding:24px;
+box-shadow:var(--shadow);
+}
+
+.project h2{
+margin:0 0 18px;
+font-size:28px;
+letter-spacing:-.03em;
+}
+
+.phones{
+display:flex;
+gap:16px;
+overflow-x:auto;
+padding-bottom:6px;
+align-items:flex-end;
+}
+
+.phone{
+width:180px;
+min-width:180px;
+background:linear-gradient(180deg,#0f172a,#111827);
+border-radius:30px;
+padding:10px;
+position:relative;
+box-shadow:0 24px 48px rgba(15,23,42,.18);
+border:1px solid rgba(255,255,255,.12);
+}
+
+.phone::before{
+content:"";
+position:absolute;
+top:8px;
+left:50%;
+transform:translateX(-50%);
+width:74px;
+height:18px;
+border-radius:999px;
+background:#09101e;
+z-index:2;
+}
+
+.screen{
+width:100%;
+aspect-ratio:9/19.5;
+object-fit:cover;
+border-radius:21px;
+background:#e5e7eb;
+}
+
+footer{
+padding:40px 0 60px;
+color:var(--muted);
+font-size:14px;
+}
+
+@media(max-width:960px){
+.grid{grid-template-columns:1fr}
+}
+
+@media(max-width:640px){
+.wrap{width:min(100% - 20px,1240px)}
+.project{padding:18px;border-radius:22px}
+.project h2{font-size:24px}
+.phone{width:150px;min-width:150px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrap">
+
+<header>
+<h1>产品经理作品集</h1>
+<p>移动端产品项目展示</p>
+</header>
+
+<main class="grid">
+
+<section class="project">
+<h2>微信推客</h2>
+<div class="phones">
+<div class="phone"><img class="screen" src="wechat1.png"></div>
+<div class="phone"><img class="screen" src="wechat2.png"></div>
+<div class="phone"><img class="screen" src="wechat3.png"></div>
+<div class="phone"><img class="screen" src="wechat4.png"></div>
+</div>
+</section>
+
+<section class="project">
+<h2>云连锁 B 端</h2>
+<div class="phones">
+<div class="phone"><img class="screen" src="chainb1.png"></div>
+<div class="phone"><img class="screen" src="chainb2.png"></div>
+<div class="phone"><img class="screen" src="chainb3.png"></div>
+</div>
+</section>
+
+<section class="project">
+<h2>云连锁 C 端</h2>
+<div class="phones">
+<div class="phone"><img class="screen" src="chainc1.png"></div>
+<div class="phone"><img class="screen" src="chainc2.png"></div>
+<div class="phone"><img class="screen" src="chainc3.png"></div>
+<div class="phone"><img class="screen" src="chainc4.png"></div>
+<div class="phone"><img class="screen" src="chainc5.png"></div>
+</div>
+</section>
+
+<section class="project">
+<h2>电商 APP</h2>
+<div class="phones">
+<div class="phone"><img class="screen" src="app1.png"></div>
+<div class="phone"><img class="screen" src="app2.png"></div>
+<div class="phone"><img class="screen" src="app3.png"></div>
+<div class="phone"><img class="screen" src="app4.png"></div>
+</div>
+</section>
+
+</main>
+
+<footer>
+© Product Manager Portfolio
+</footer>
+
+</div>
+
+</body>
+</html>
